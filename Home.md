@@ -1,3 +1,6 @@
+# Backstory
+This was a project I did way back in 2014, and later programmed summer 2015. Since then pictures and videos of the bookshelf playing snake and tetris has gone viral a number of times. Finally I've taken the time to write up some words on how I made the thing, and made the simple code I wrote available to anyone interested. Sorry for the lack of descriptive pictures. I didn't anticipate there being so much interest in the project, so i neglected to document the process at the time.
+
 # The bookshelf
 The bookshelf itself was made using IKEAs Expedit bookshelf series, now defunct and replaced by the Kallax series, which would work equally well. I used four 5x5 and two custom made 4x5 shelves and assembled them all to make one continuous bookshelf 14x10. Each "cell" measures about 30x30 cm, so the full bookshelf is about 3.8m heigh and 5m wide. I used a white bookshelf which works very well with the LEDs, as I only need three or four neopixels in each "cell" to make it light up completely.
 
@@ -17,7 +20,9 @@ I used 22awg solid core wiring, like this:
 
 It is essential to use wire that can handle a lot of current. I'll get back to that under the power heading. The problem with strong solid core wiring is that it makes the soldering even more of a hassle.
 
-To minimise the amount of wire I needed, and reduce the complexity of mounting the neopixels in each cell, I chose to cable them in columns and mount the neopixels, with double sided tape, inside their plastic protection. This means I have to power 14 columns of 4x9 neopixels.
+To minimise the amount of wire I needed, and reduce the complexity of mounting the neopixels in each cell, I chose to cable them in columns and mount the neopixels, with double sided tape, inside their plastic protection. This means I have to power 14 columns of 4x9 neopixels. Here is a picture of a strip of four pixels in a cell:
+
+![Once cell in the bookshelf](https://mberntsen.no/pictures/bookshelf2.jpg)
 
 I've chosen to add neopixels to only the top nine rows, since I use the bottom row for storage boxes, which would hide the light anyway. The advantage is that these boxes also hide all the wiring going from each column to the Fadecandy controllers. Since I constructed the bookshelf first, then thought to add the neopixels later (not recommended), the wiring was a bit messy.
 
