@@ -50,3 +50,6 @@ I chose to use Javascript because I had some experience with it, and it seemed c
 [Tetris played on the bookshelf](https://www.youtube.com/watch?v=-vMah2H9-WQ)
 
 Both bookworm (snake clone) and the Tetris clone work nicely even on the relatively tiny grid, and are quite playable. I chose to use a wireless Xbox360 controller, but there are tons of options.
+
+# Extra credit
+I've connected the three DC power supplies to a computer controlled relay (D-Link DSP-W215) and I use a PIR sensor and IFTTTs Maker channel web hooks to switch the bookshelf off automatically after about 30 minutes of inactivity in the living room. This way I don't have to remember to turn the bookshelf off when I leave the house and so on. At this point the bookshelf has been lit up every day for over two years, but I still don't like to leave it on when I'm not home.
