@@ -19,6 +19,8 @@ It is essential to use wire that can handle a lot of current. I'll get back to t
 
 To minimise the amount of wire I needed, and reduce the complexity of mounting the neopixels in each cell, I chose to cable them in columns and mount the neopixels, with double sided tape, inside their plastic protection. This means I have to power 14 columns of 4x9 neopixels.
 
+I've chosen to add neopixels to only the top nine rows, since I use the bottom row for storage boxes, which would hide the light anyway. The advantage is that these boxes also hide all the wiring going from each column to the Fadecandy controllers. Since I constructed the bookshelf first, then thought to add the neopixels later (not recommended), the wiring was a bit messy.
+
 # Powering
 Each of the neopixels I used uses only about 60mA maximum (white) at 5V. Still, there are 500+ neopixels in total. This means that the whole grid can consume 30A+ at 5V. That's no joke! 30 amps is serious business. We're talking real chance of fire here, if you're not careful. To minimise the load on any one wire, I power each column separately. This means that no wire needs to take more than about 2A. Even this is a bit excessive, but during normal use, the actual amperage rarely goes above 1A, and is usually much less, since i never use full white and never 100% brightness. In fact I chose to limit the brightness to 80% in the Fadecandy server. This prevents me from using too much amperage by mistake.
 
@@ -34,3 +36,12 @@ https://learn.adafruit.com/1500-neopixel-led-curtain-with-raspberry-pi-fadecandy
 I use two controllers even tough one would suffice, since it makes it easier to wire each column separately.
 
 A Raspberry Pi is used to control the two Fadecandy controllers. Any Raspberry Pi should do, but one with four USB ports will make things easier, since I use two ports for the controllers and one for the joystick.
+
+There are a ton of ways in which you could program these neopixels. I chose one that seemed easy for me, but take a look at the excellent tutorials over at Adafruit to consider the options.
+
+# Programming
+I chose to use Javascript because I had some experience with it, and it seemed convenient. Tetris ended up looking like this:
+
+[Tetris played on the bookshelf](https://www.youtube.com/watch?v=-vMah2H9-WQ)
+
+Both bookworm (snake clone) and the Tetris clone work nicely even on the relatively tiny grid, and are quite playable. I chose to use a wireless Xbox360 controller, but there are tons of options.
