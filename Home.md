@@ -22,7 +22,7 @@ It is essential to use wire that can handle a lot of current. I'll get back to t
 
 To minimise the amount of wire I needed, and reduce the complexity of mounting the neopixels in each cell, I chose to cable them in columns and mount the neopixels, with double sided tape, inside their plastic protection. This means I have to power 14 columns of 4x9 neopixels. Here is a picture of a strip of four pixels in a cell:
 
-![Once cell in the bookshelf](https://mberntsen.no/pictures/bookshelf2.jpg)
+![Once cell in the bookshelf](https://mberntsen.no/pictures/bookshelf_cell1.jpg)
 
 I've chosen to add neopixels to only the top nine rows, since I use the bottom row for storage boxes, which would hide the light anyway. The advantage is that these boxes also hide all the wiring going from each column to the Fadecandy controllers. Since I constructed the bookshelf first, then thought to add the neopixels later (not recommended), the wiring was a bit messy.
 
