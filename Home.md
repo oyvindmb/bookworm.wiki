@@ -7,4 +7,22 @@ The bookshelf itself was made using IKEAs Expedit bookshelf series, now defunct 
 I used neopixel strips from Adafruit, like these:
   https://www.adafruit.com/products/2949
 
-I chose to use white neopixel strips with maximum spacing between the LEDs (i.e. 30 LEDs pr. meter). This helps spread the light throughout each "cell".
+I chose to use white neopixel strips with maximum spacing between the LEDs (i.e. 30 LEDs pr. meter). This helps spread the light throughout each "cell". This setup worked even better than I had hoped. Each cell lights up nicely and the colour is very obvious. There is some bleed through of colour between cells, but very little.
+
+# Wiring
+Wiring all the pixels together was by far the most time consuming exercise of this whole project, even considering time coding the games. Using only neopixel strips and no extra wiring would require an exorbitant amount of pixels, which would consume excessive power. Therefore I cut each neopixel strip into strips of four neopixels, one for each cell. Three would probably suffice, but I had bought some extra. I chose to use neopixel strips with only one signal pin, to minimise the amount of cabling. Still, there is about 30cm of wiring between each cell, three wires, pluss extra wiring when connecting each "column" to the Fadecandy controllers. All in all, I cut, stripped, soldered and shrinkwrapped about 80 meters of wiring.
+
+I used 22awg solid core wiring, like this: 
+  https://www.adafruit.com/products/1311
+
+It is essential to use wire that can handle a lot of current. I'll get back to that under the power heading. The problem with strong solid core wiring is that it makes the soldering even more of a hassle.
+
+To minimise the amount of wire I needed, and reduce the complexity of mounting the neopixels in each cell, I chose to cable them in columns and mount the neopixels, with double sided tape, inside their plastic protection. This means I have to power 14 columns of 4x9 neopixels.
+
+# Powering
+Each of the neopixels I used uses only about 60mA maximum (white) at 5V. Still, there are 500+ neopixels in total. This means that the whole grid can consume 30A+ at 5V. That's no joke! 30 amps is serious business. We're talking real chance of fire here, if you're not careful. To minimise the load on any one wire, I power each column separately. This means that no wire needs to take more than about 2A. Even this is a bit excessive, but during normal use, the actual amperage rarely goes above 1A, and is usually much less, since i never use full white and never 100% brightness. In fact I chose to limit the brightness to 80% in the Fadecandy server. This prevents me from using too much amperage by mistake.
+
+For power I use three separate 10A 5V switching DC power supplies, like these: 
+  https://www.adafruit.com/products/658
+
+Again, use quality power supplies! I could use one 30A 5V DC power supply of course, but those are not easily available. Also the necessary wire to take 30A all at once would need to be huge. Much safer to use three separate 10A supplies. I distribute power to 5 or 4 columns from each power supply. The weak point in this setup is the distribution point where all the wires from each column meets the power supply. Make sure to use something that can handle the full 10 amps. A regular barrel adapter will rarely be rated to handle 10 amps.
