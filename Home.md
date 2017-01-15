@@ -20,7 +20,7 @@ I used 22awg solid core wiring, like this:
 
 It is essential to use wire that can handle a lot of current. I'll get back to that under the power heading. The problem with strong solid core wiring is that it makes the soldering even more of a hassle.
 
-To minimise the amount of wire I needed, and reduce the complexity of mounting the neopixels in each cell, I chose to cable them in columns and mount the neopixels, with double sided tape, inside their plastic protection. This means I have to power 14 columns of 4x9 neopixels. Here is a picture of a strip of four pixels in a cell:
+To minimise the amount of wire I needed, and reduce the complexity of mounting the neopixels in each cell, I chose to cable them in columns and mount the neopixels vertically, with double sided tape, inside their plastic protection. This means I have to power and signal 14 columns of 4x9 neopixels. Here is a picture of a strip of four pixels in a cell:
 
 ![Once cell in the bookshelf](https://mberntsen.no/pictures/bookshelf_cell1.jpg)
 
