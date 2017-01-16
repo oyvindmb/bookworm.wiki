@@ -38,8 +38,11 @@ For power I use three separate 10A 5V switching DC power supplies, like these:
 Again, use quality power supplies! I could use one 30A 5V DC power supply of course, but those are not easily available. Also the necessary wire to take 30A all at once would need to be huge. Much safer to use three separate 10A supplies. I distribute power to 5 or 4 columns from each power supply. The weak point in this setup is the distribution point where all the wires from each column meets the power supply. Make sure to use something that can handle the full 10 amps. A regular barrel adapter will rarely be rated to handle 10 amps.
 
 # Fadecandy and Raspberry Pi
-I use two Fadecandy controllers to communicate with the neopixels, for convenience. This enables me to use Open Pixel Protocol and Javascript to program the pixels, and it also provides some other neat features. Take a look at the Fadecandy github project or this nice tutorial from Adafruit:
-https://learn.adafruit.com/1500-neopixel-led-curtain-with-raspberry-pi-fadecandy
+I use two Fadecandy controllers to communicate with the neopixels, for convenience. This enables me to use Open Pixel Protocol and Javascript to program the pixels, and it also provides some other neat features.
+  https://www.adafruit.com/products/1689
+
+Take a look at the Fadecandy github project or this nice tutorial from Adafruit:
+  https://learn.adafruit.com/1500-neopixel-led-curtain-with-raspberry-pi-fadecandy
 
 I use two controllers even though one would suffice, since it makes it easier to wire each column separately.
 
